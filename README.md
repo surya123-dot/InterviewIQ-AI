@@ -1,106 +1,127 @@
-# InterviewIQ.ai
+# InterviewIQ.AI 🚀
 
-InterviewIQ.AI is a full-stack web application designed to help users prepare for interviews using AI-powered simulations. It allows users to upload their resumes, generate personalized interview questions, practice technical and HR rounds, and receive intelligent feedback. The platform follows a scalable SaaS architecture with a credit-based system and integrated payments.
+**AI-Powered Interview Preparation Platform**
 
-## Features
+InterviewIQ.AI is a full-stack web application that helps candidates prepare for job interviews through AI-powered practice sessions, resume-based question generation, and performance feedback.
 
-- **Resume Upload**: Upload and process PDF resumes for analysis  
-- **AI Question Generation**: Generate interview questions based on resume content  
-- **Interview Practice**: Practice both technical and HR interview rounds  
-- **Feedback System**: Get intelligent performance feedback  
-- **Credit System**: Usage controlled via credit-based access  
-- **Payments Integration**: Purchase credits securely using Razorpay  
-- **Authentication**: Google login with Firebase Authentication  
-- **Validation**: Backend validation for secure and consistent data handling  
-- **File Handling**: Resume upload and processing support  
-- **Frontend**: Responsive UI with smooth animations using Framer Motion  
+## ✨ Features
 
-## Project Structure
+- **Google Authentication** – Sign in using Google.
+- **Resume Upload** – Upload your resume in PDF format.
+- **AI Question Generation** – Generate personalized interview questions based on resume content.
+- **Mock Interviews** – Practice technical and HR interview rounds.
+- **AI Feedback** – Get feedback on your interview performance.
+- **Interview History** – Review previous interview sessions and reports.
+- **Responsive UI** – Use the application across different screen sizes.
 
-### Backend (`InterviewIQ-Backend`)
+## 🛠️ Tech Stack
 
-- `src/`
-  - `config/`: Configuration files (DB, environment setup)
-  - `controllers/`: Route handlers for authentication, interviews, payments, and users
-  - `middlewares/`: Authentication, error handling, and request validation
-  - `models/`: Mongoose models (User, Resume, Credits, Sessions)
-  - `routes/`: API route definitions
-  - `services/`: Business logic for AI processing and interview generation
-  - `utils/`: Helper functions and utilities
-- `package.json`, `tsconfig.json`
+| Frontend | Backend |
+|---|---|
+| React.js | Node.js |
+| Vite | Express.js |
+| JavaScript | MongoDB |
+| Redux Toolkit | Mongoose |
+| CSS | JWT Authentication |
 
-### Frontend (`InterviewIQ-Frontend`)
+**Other Technologies:** Firebase Authentication, Gemini API, Multer, Axios.
 
-- `src/`
-  - `components/`: Reusable UI components
-  - `pages/`: Application pages (dashboard, interview, login, etc.)
-  - `context/`: Global state management
-  - `utils/`: Helper utilities
-  - `assets/`: Images and static files
-- `public/`
-- `package.json`, `vite.config.js`
+## 📁 Project Structure
 
-## Getting Started
+```text
+InterviewIQ-AI/
+│
+├── client/
+│   ├── public/
+│   └── src/
+│       ├── assets/
+│       ├── components/
+│       ├── pages/
+│       ├── redux/
+│       └── utils/
+│
+├── server/
+│   ├── config/
+│   ├── controllers/
+│   ├── middlewares/
+│   ├── models/
+│   ├── public/
+│   ├── routes/
+│   └── services/
+│
+├── README.md
+└── package-lock.json
+```
 
-### Backend
+## ⚙️ Getting Started
 
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
+### 1. Clone the repository
 
-2. Configure environment variables:
+```bash
+git clone https://github.com/surya123-dot/InterviewIQ-AI.git
+cd InterviewIQ-AI
+```
 
-   Create a `.env` file in the `InterviewIQ-Backend` directory:
+### 2. Setup the Backend
 
-   ```env
-   PORT=8000
-   MONGO_URI=your_mongodb_connection_string
-   JWT_SECRET=your_jwt_secret
-   FIREBASE_CONFIG=your_firebase_config
-   ```
+```bash
+cd server
+npm install
+```
 
-   Do not commit `.env` to version control.
+Create a `.env` file inside the `server` directory:
 
-3. Start the server:
-   ```bash
-   npm run dev
-   ```
+```env
+PORT=8000
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+GEMINI_API_KEY=your_gemini_api_key
+```
 
-### Frontend
+Start the backend:
 
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
+```bash
+npm run dev
+```
 
-2. (Optional) Create `.env` file in `InterviewIQ-Frontend`:
+### 3. Setup the Frontend
 
-   ```env
-   VITE_API_URL=http://localhost:5173/
-   ```
+Open another terminal:
 
-3. Start development server:
-   ```bash
-   npm run dev
-   ```
+```bash
+cd client
+npm install
+```
 
-## Technologies Used
+Create the frontend `.env` file and configure the Firebase credentials and any frontend API URL variables required by the application.
 
-- **Frontend**: React.js, Vite, JavaScript, CSS, Framer Motion  
-- **Backend**: Node.js, Express.js, MongoDB, Mongoose  
-- **Authentication**: Firebase Google Authentication, JWT  
-- **Payments**: Razorpay  
-- **File Uploads**: Multer  
+Start the frontend:
 
-## Contributing
+```bash
+npm run dev
+```
 
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+### 4. Open the Application
 
-## License
+Visit:
 
-This project is licensed under the MIT License.
+```text
+http://localhost:5173
+```
+
+## 🔐 Environment Variables
+
+Never upload your `.env` files, API keys, database credentials, or JWT secrets to GitHub.
+
+Configure your own MongoDB database, Gemini API key, and Firebase project before running the application.
+
+## 🚀 Future Improvements
+
+- More interview categories and difficulty levels.
+- Improved AI-powered performance analytics.
+- Additional interview practice features.
+- Enhanced user dashboard.
 
 ---
 
-InterviewIQ.ai aims to provide a realistic and efficient interview preparation experience using AI. The modular architecture ensures scalability, maintainability, and ease of future enhancements.
+**InterviewIQ.AI** – Practice smarter. Prepare better. Interview with confidence.
